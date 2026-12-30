@@ -27,10 +27,16 @@ jobs:
           cache: pip
 
       - name: Install dependencies
-        run: pip install -r requirements.txt ruff==0.16.10
+        run: pip install -r requirements.txt -r requirements-dev.txt
 
       - name: Lint
         run: ruff check .
+
+      - name: Test
+        run: pytest
+
+      - name: Verify frontend assets
+        run: npm ci --no-audit --no-fund && npm run build && git diff --exit-code -- static/
 
   docker:
     runs-on: ubuntu-latest

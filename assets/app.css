@@ -1,0 +1,6 @@
+@import "tailwindcss" source(none);
+@source "../static/index.html";
+@theme {
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+[x-cloak] { display: none !important; }

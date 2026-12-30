@@ -1,0 +1,14 @@
+{
+  "name": "maps-lead-scraper",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i assets/app.css -o static/app.css --minify",
+    "build:js": "cp node_modules/alpinejs/dist/cdn.min.js static/alpine.min.js",
+    "build": "npm run build:css && npm run build:js"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "alpinejs": "3.17.6",
+    "tailwindcss": "4.3.5"
+  }
+}

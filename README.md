@@ -29,6 +29,8 @@ python3 main.py
 
 Visit <http://localhost:8000>, open the gear menu, enter your search terms and locations, and hit **Start**.
 
+Compiled frontend assets are committed in `static/`. If you change styles or markup, rebuild them with `npm install && npm run build`. Run tests with `pip install -r requirements-dev.txt && pytest`.
+
 ## Keep in mind
 
 - The key is yours, so searches draw on your Google Cloud quota.
